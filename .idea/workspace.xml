@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3a7e20de-9de4-4715-a812-7ac188ad99d5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DOM/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DOM/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DOM/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/public/vite.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/src/App.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/src/App.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/src/assets/react.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/src/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/src/main.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/tsconfig.node.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/React/plantillaCurso/vite.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Metodos/metodos.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Metodos/metodos.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Metodos/metodos2.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Metodos/metodos2.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Variable_base/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Variable_base/main.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Varibles_diferentes/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/Varibles_diferentes/main.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/interfaces/interface.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/interfaces/interface.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/interfaces/interface2.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/interfaces/interface2.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/listas/listas.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dist/listas/listas.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/clases.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/clases.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/empleado.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/empleado.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/implementacion.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/implementacion.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Clases/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Fetch/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Fetch/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Fetch/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Fetch/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Genericos/extends/extends.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Genericos/extends/extends.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Genericos/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Jest/jest.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Jest/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Jest/usuario.test.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Jest/usuario.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Metodos/metodos.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Metodos/metodos2.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Metodos/metodos2.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Varibles_diferentes/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Varibles_diferentes/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/decoradores/decordores.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/decoradores/decordores.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interfaces/interface.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interfaces/interface.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interfaces/interface2.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/interfaces/interface2.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/listas/listas.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/listas/listas.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sitioWeb/public/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sitioWeb/public/scripts/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sitioWeb/src/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sitioWeb/src/main.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sitioWeb/src/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/types/types.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/types/types.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="HTML File" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="38g09La4eyxKbXoYaliw7SiYrER" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Node.js.clases.ts.executor": "Run",
+    "Node.js.extends.ts.executor": "Run",
+    "Node.js.implementacion.ts.executor": "Run",
+    "Node.js.interface.ts.executor": "Run",
+    "Node.js.interface2.ts.executor": "Run",
+    "Node.js.listas.ts.executor": "Run",
+    "Node.js.main.ts.executor": "Run",
+    "Node.js.metodos.ts.executor": "Run",
+    "Node.js.metodos2.ts.executor": "Run",
+    "Node.js.types.ts.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "/home/gerardo-j-rito/curso-typesccript-basico/src/Jest/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/src/sitioWeb/public" />
+      <recent name="$PROJECT_DIR$/src/sitioWeb" />
+      <recent name="$PROJECT_DIR$/src/sitioWeb/src" />
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-WS-253.30387.83" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3a7e20de-9de4-4715-a812-7ac188ad99d5" name="Changes" comment="" />
+      <created>1769205753455</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769205753455</updated>
+      <workItem from="1769205754617" duration="2914000" />
+      <workItem from="1769438120100" duration="21622000" />
+      <workItem from="1769525365974" duration="10795000" />
+      <workItem from="1769578041895" duration="3925000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/src/Clases/main.js" />
+        <option value="$PROJECT_DIR$/src/Genericos/extends/extends.js" />
+        <option value="$PROJECT_DIR$/src/Clases/implementacion.js" />
+        <option value="$PROJECT_DIR$/src/Clases/empleado.js" />
+        <option value="$PROJECT_DIR$/DOM/main.js" />
+        <option value="$PROJECT_DIR$/src/types/types.js" />
+        <option value="$PROJECT_DIR$/src/decoradores/decordores.js" />
+        <option value="$PROJECT_DIR$/src/Fetch/main.js" />
+      </list>
+    </option>
+  </component>
+</project>
